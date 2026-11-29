@@ -1,0 +1,15 @@
+
+[project]
+name = "electricity-bill-by-tariff-slabs"
+version = "0.1.0"
+description = "Calculate electricity bills using progressive tariff slabs"
+requires-python = ">=3.13"
+dependencies = []
+
+[tool.ruff]
+line-length = 88
+target-version = "py313"
+
+[tool.mypy]
+python_version = "3.13"
+strict = true
