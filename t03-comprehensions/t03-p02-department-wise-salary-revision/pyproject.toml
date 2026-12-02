@@ -1,0 +1,17 @@
+[project]
+name = "department-wise-salary-revision"
+version = "0.1.0"
+description = "Apply a 10% raise to Engineering salaries using a dictionary comprehension"
+requires-python = ">=3.13"
+dependencies = []
+
+[tool.ruff]
+line-length = 88
+target-version = "py313"
+
+[tool.black]
+line-length = 88
+
+[tool.mypy]
+python_version = "3.13"
+strict = true
