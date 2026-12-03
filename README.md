@@ -128,3 +128,30 @@ covers:
 
 Together, these exercises show how thoughtful module and package design
 improves reuse, clarity and import reliability.
+
+## Topic 6: Virtual Environments and pip
+
+Topic 6 covers managing isolated Python environments and reliable
+dependencies. It includes:
+
+- Creating virtual environments and installing packages with pip.
+- Pinning dependencies and reproducing an installation.
+- Separating runtime and development dependencies.
+- Diagnosing incompatible package requirements.
+- Auditing vulnerabilities and using hash-locked installations.
+
+### Topic 6 Assignments
+
+1. **New Developer Onboarding Environment** — create an isolated environment
+   and verify its interpreter and installed packages.
+2. **Reproducible Build for Deployment** — capture package versions and
+   recreate them in a fresh environment.
+3. **Separating Runtime and Developer Dependencies** — define and verify
+   production and development installation modes.
+4. **Resolving a Dependency Conflict** — identify incompatible requirements
+   and select compatible package releases.
+5. **Supply-Chain Security Audit and Hash-Locked Install** — audit
+   dependencies and verify installations against recorded hashes.
+
+Together, these exercises build skills for repeatable, isolated and safer
+Python installations.
