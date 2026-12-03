@@ -77,3 +77,28 @@ along with generators for lazy, memory-efficient processing.
 
 Together, these assignments show how comprehensions make collection processing
 expressive and readable, while generators help limit memory use.
+
+## Topic 4: Functions
+
+Topic 4 practices reusable functions, input validation and composing behavior
+with closures and decorators. It covers:
+
+- Default and keyword-only arguments, `*args` and `**kwargs`.
+- Returning multiple values and validating function inputs.
+- Higher-order functions, closures and reusable rule pipelines.
+- Decorators, retry behavior, time-to-live caching and dependency injection.
+
+### Topic 4 Assignments
+
+1. **Forex Currency Converter** — convert amounts using default or custom
+   rates and an optional fee.
+2. **Patient BMI Screening** — calculate BMI and return its health category.
+3. **Multi-Channel Alert Dispatcher** — create dispatch records for multiple
+   recipients and metadata.
+4. **Composable Discount Rules Engine** — create and apply reusable discount
+   functions in order.
+5. **Resilient Exchange-Rate Client** — add retry and time-limited caching to
+   an exchange-rate function.
+
+Together, these exercises show how functions can encapsulate reusable logic
+and combine into flexible, testable and resilient programs.
