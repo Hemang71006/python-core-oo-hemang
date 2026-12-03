@@ -29,3 +29,30 @@ validation to realistic business problems. It covers:
 
 Together, these exercises progress from basic calculations to reusable,
 type-aware programs that validate real-world input.
+
+## Topic 2: Lists, Tuples, Dictionaries and Sets
+
+Topic 2 explores Python's core collection types and how to select the right
+structure for practical problems. It covers:
+
+- Lists for ordered, changeable collections and queue operations.
+- Tuples for fixed records such as immutable route coordinates.
+- Dictionaries for key-value data, aggregation and lookup.
+- Sets for unique values and efficient membership checks.
+- `Counter` and `deque` for ranking suggestions and tracking sliding windows.
+
+### Topic 2 Assignments
+
+1. **Hospital OPD Queue Manager** — manage patient registration, emergency
+   priority, cancellations and service order.
+2. **Delivery Route Waypoints** — analyze immutable coordinate pairs and find
+   a route's bounding box.
+3. **Multi-Warehouse Stock Consolidation** — merge inventory and identify
+   items that need reordering.
+4. **Social Network Follow Suggestions** — rank new account suggestions using
+   shared follow relationships.
+5. **Card Fraud Velocity Detector** — detect transaction velocity and device
+   hopping with per-card sliding windows.
+
+Together, these exercises build confidence in choosing and combining
+collections to model, process and analyze real-world data.
