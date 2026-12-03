@@ -1,0 +1,14 @@
+[project]
+name = "employee-payslip-generator"
+version = "0.1.0"
+description = "Generate employee payslips using salary components"
+requires-python = ">=3.13"
+dependencies = []
+
+[tool.ruff]
+line-length = 88
+target-version = "py313"
+
+[tool.mypy]
+python_version = "3.13"
+strict = true
