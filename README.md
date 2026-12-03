@@ -56,3 +56,24 @@ structure for practical problems. It covers:
 
 Together, these exercises build confidence in choosing and combining
 collections to model, process and analyze real-world data.
+
+## Topic 3: Comprehensions
+
+Topic 3 explores comprehensions for filtering, transforming and grouping data,
+along with generators for lazy, memory-efficient processing.
+
+### Topic 3 Assignments
+
+1. **In-Stock Product Listing** — filter and transform product records with a
+   list comprehension.
+2. **Department-wise Salary Revision** — update Engineering employee salaries
+   with a dictionary comprehension.
+3. **Suspicious IP Extraction from Server Logs** — identify error-producing IP
+   addresses with set and dictionary comprehensions.
+4. **Cinema Seat Availability Grid** — analyze a two-dimensional seat layout
+   with nested comprehensions.
+5. **Memory-Efficient Revenue Aggregation** — compare list comprehensions with
+   lazy generators for large data sets.
+
+Together, these assignments show how comprehensions make collection processing
+expressive and readable, while generators help limit memory use.
