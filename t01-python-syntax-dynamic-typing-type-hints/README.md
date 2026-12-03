@@ -1,11 +1,4 @@
-# python-core-oo-hemang
-
-BridgeLabz Python Core and Object-Oriented Programming assignment repository.
-It contains a series of small Python programs that build practical programming
-skills step by step. Each problem is separate and has its own README with the
-exact sample input, expected output and verification notes.
-
-## Topic 1: Python Syntax, Dynamic Typing and Type Hints
+# Topic 1: Python Syntax, Dynamic Typing and Type Hints
 
 Topic 1 focuses on writing correct Python programs and describing data clearly.
 The important ideas are:
