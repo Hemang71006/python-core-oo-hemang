@@ -1,0 +1,17 @@
+[project]
+name = "hospital-opd-queue-manager"
+version = "0.1.0"
+description = "Manage a hospital OPD waiting queue with list operations"
+requires-python = ">=3.13"
+dependencies = []
+
+[tool.ruff]
+line-length = 88
+target-version = "py313"
+
+[tool.black]
+line-length = 88
+
+[tool.mypy]
+python_version = "3.13"
+strict = true
