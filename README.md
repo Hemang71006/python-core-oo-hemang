@@ -102,3 +102,29 @@ with closures and decorators. It covers:
 
 Together, these exercises show how functions can encapsulate reusable logic
 and combine into flexible, testable and resilient programs.
+
+## Topic 5: Python Modules
+
+Topic 5 practices organizing reusable code into modules and packages. It
+covers:
+
+- Splitting code into importable modules and packages with clear APIs.
+- Using relative imports and a `__main__` guard for command-line programs.
+- Loading configured implementations dynamically.
+- Preventing circular imports with shared types and type-only imports.
+
+### Topic 5 Assignments
+
+1. **Signup Form Validators Module** — reuse email and password validators in
+   a signup workflow.
+2. **Logistics Unit Conversion Module** — provide importable conversions and
+   a command-line interface.
+3. **E-Commerce Toolkit Package Layout** — organize pricing and inventory
+   features into a reusable package.
+4. **Payment Provider Loader from Configuration** — dynamically load the
+   selected provider.
+5. **Fixing a Circular Import in a Banking Package** — use shared types or
+   type-only imports to keep dependencies safe.
+
+Together, these exercises show how thoughtful module and package design
+improves reuse, clarity and import reliability.
