@@ -1,0 +1,17 @@
+[project]
+name = "multi-channel-alert-dispatcher"
+version = "0.1.0"
+description = "Build alert dispatch records for multiple recipients"
+requires-python = ">=3.13"
+dependencies = []
+
+[tool.ruff]
+line-length = 88
+target-version = "py313"
+
+[tool.black]
+line-length = 88
+
+[tool.mypy]
+python_version = "3.13"
+strict = true
