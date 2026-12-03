@@ -1,0 +1,17 @@
+[project]
+name = "cinema-seat-availability-grid"
+version = "0.1.0"
+description = "Analyse a cinema seat grid with nested comprehensions"
+requires-python = ">=3.13"
+dependencies = []
+
+[tool.ruff]
+line-length = 88
+target-version = "py313"
+
+[tool.black]
+line-length = 88
+
+[tool.mypy]
+python_version = "3.13"
+strict = true
