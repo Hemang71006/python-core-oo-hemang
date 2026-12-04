@@ -237,3 +237,33 @@ covers:
 
 Together, these exercises show how a stable interface lets new implementations
 join a system without changing the code that uses them.
+
+## Topic 10: Dataclasses
+
+Topic 10 shows how dataclasses remove the boilerplate around small data
+records, from immutable values to validated, serializable and typed events. It
+covers:
+
+- Declaring records with `@dataclass` and generating `__init__` and `__repr__`.
+- Making records immutable with `frozen=True`.
+- Providing safe per-instance defaults with `field(default_factory=list)`.
+- Validating data automatically with `__post_init__()` and computed properties.
+- Inspecting and converting records with `fields()`, `asdict()` and `replace()`.
+- Building compact, typed records with `slots=True` and `kw_only=True`.
+- Serializing and rebuilding typed records with a small registry.
+
+### Topic 10 Assignments
+
+1. **Retail Product Catalog Records** — model immutable products with a frozen
+   dataclass and sort them by price.
+2. **Patient Record with Safe Defaults** — give each patient an independent
+   allergies list using `field(default_factory=list)`.
+3. **Order with Validated Line Items** — validate line items in
+   `__post_init__()` and expose a computed `total` property.
+4. **Application Configuration Loader** — build a config from a dict with
+   `fields()`, `asdict()`, `replace()` and logged warnings.
+5. **Event-Sourced Account with Typed Events** — replay frozen, slotted,
+   keyword-only events with a type registry.
+
+Together, these exercises show how dataclasses keep small records concise,
+immutable when needed, validated on creation and easy to serialize.

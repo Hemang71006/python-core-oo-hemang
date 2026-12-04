@@ -1,0 +1,17 @@
+[project]
+name = "application-configuration-loader"
+version = "0.1.0"
+description = "Load application configuration from a dict with safe defaults"
+requires-python = ">=3.13"
+dependencies = []
+
+[tool.ruff]
+line-length = 88
+target-version = "py313"
+
+[tool.black]
+line-length = 88
+
+[tool.mypy]
+python_version = "3.13"
+strict = true
