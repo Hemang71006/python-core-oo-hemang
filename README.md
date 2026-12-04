@@ -209,3 +209,31 @@ from simple method overriding to cooperative mixins and composition. It covers:
 
 Together, these exercises show how inheritance shares behavior safely, and how
 mixins, MRO, composition and the Template Method guide design decisions.
+
+## Topic 9: Polymorphism
+
+Topic 9 shows how one interface can serve many behaviors, from method
+overriding to duck typing, abstract base classes and strategy objects. It
+covers:
+
+- Common interfaces and runtime method dispatch.
+- Duck typing and the open-closed principle.
+- Abstract base classes and factories for extensible output formats.
+- The Strategy pattern and composing rules in a deliberate order.
+- Registries and decorators that add implementations without editing callers.
+
+### Topic 9 Assignments
+
+1. **Flooring Cost Estimator** — total the area of rectangles, circles and
+   triangles through one `area()` interface.
+2. **Checkout with Card, UPI and Wallet** — pay through any object that
+   provides `pay()` without checking its class.
+3. **Report Exporters Using ABC and a Factory** — export rows as CSV, JSON or
+   HTML behind an abstract interface.
+4. **Airline Dynamic Pricing Strategies** — apply last-minute, early-bird and
+   loyalty rules in order.
+5. **Multi-Country Tax Calculators** — register tax policies per region and
+   reuse the Topic 7 `Money` value object.
+
+Together, these exercises show how a stable interface lets new implementations
+join a system without changing the code that uses them.
