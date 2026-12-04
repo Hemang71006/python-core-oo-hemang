@@ -1,0 +1,17 @@
+[project]
+name = "insurance-premium-template-method"
+version = "0.1.0"
+description = "Compute insurance premiums with the Template Method pattern"
+requires-python = ">=3.13"
+dependencies = []
+
+[tool.ruff]
+line-length = 88
+target-version = "py313"
+
+[tool.black]
+line-length = 88
+
+[tool.mypy]
+python_version = "3.13"
+strict = true
