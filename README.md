@@ -155,3 +155,30 @@ dependencies. It includes:
 
 Together, these exercises build skills for repeatable, isolated and safer
 Python installations.
+
+## Topic 7: Object-Oriented Python — Classes and Objects
+
+Topic 7 introduces classes that combine data with the behavior that operates
+on it. It covers:
+
+- Defining classes, creating objects and encapsulating state.
+- Instance attributes versus shared class attributes.
+- Read-only properties, class methods and static methods.
+- Special methods for object output and operator overloading.
+- Custom exceptions and immutable value objects.
+
+### Topic 7 Assignments
+
+1. **Savings Account Basics** — manage a validated account balance with
+   deposit and withdrawal rules.
+2. **Employee Directory Record** — format employee records with `__str__`
+   and `__repr__`.
+3. **Shopping Cart with Shared Tax Configuration** — compute cart totals with
+   a shared tax rate, a factory method and a static method.
+4. **Parking Lot Management** — issue sequential tickets, track free slots
+   and charge hourly fees with custom exceptions.
+5. **Money Value Object for a Billing System** — build an immutable `Money`
+   type using `Decimal` arithmetic and operator overloading.
+
+Together, these exercises show how classes keep state and behavior together,
+validate their own data and model real-world entities safely.
