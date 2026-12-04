@@ -182,3 +182,30 @@ on it. It covers:
 
 Together, these exercises show how classes keep state and behavior together,
 validate their own data and model real-world entities safely.
+
+## Topic 8: Inheritance
+
+Topic 8 shows how subclasses reuse and specialize the behavior of a base class,
+from simple method overriding to cooperative mixins and composition. It covers:
+
+- Base classes, subclasses and method overriding with `super()`.
+- Multilevel and multiple inheritance, mixins and cooperative `super()` calls.
+- The Method Resolution Order (MRO) and how Python linearizes base classes.
+- Composition as an alternative when inheritance leads to class explosion.
+- Abstract base classes and the Template Method pattern.
+
+### Topic 8 Assignments
+
+1. **Vehicle Rental Pricing** — price car and bike rentals with a shared base
+   calculation and an insurance override.
+2. **Payroll for Engineers and Managers** — extend a base salary with a bonus
+   percentage or a per-report allowance.
+3. **Audit, Timestamp and Soft-Delete Mixins** — combine cooperative mixins
+   and inspect the resulting MRO and save order.
+4. **Escaping Class Explosion: Alerts via Composition** — compare a subclass
+   matrix with composed channel and priority objects.
+5. **Insurance Premium Template Method** — keep one premium workflow while
+   health and motor policies customize each step.
+
+Together, these exercises show how inheritance shares behavior safely, and how
+mixins, MRO, composition and the Template Method guide design decisions.
