@@ -1,8 +1,156 @@
 # Python Core and Object-Oriented Programming
 
-This repository contains BridgeLabz coursework for learning Python through
-small, practical assignments. The coursework is organized by topic and uses
-practical scenarios to build programming skills step by step.
+![Python](https://img.shields.io/badge/Python-3.13-blue)
+![Ruff](https://img.shields.io/badge/lint-ruff-orange)
+![Black](https://img.shields.io/badge/format-black-black)
+![Mypy](https://img.shields.io/badge/types-mypy-blue)
+![Topics](https://img.shields.io/badge/topics-11-brightgreen)
+
+A structured, hands-on Python repository for mastering core and object-oriented
+programming through small, real-world assignments. Each topic builds on the
+previous one, moving from syntax and data structures to functions, modules,
+classes, inheritance, polymorphism, dataclasses and exception handling. Every
+problem is self-contained, uses only the Python standard library, and is written
+to be simple, correct and beginner-friendly.
+
+## Table of Contents
+
+- [About](#about)
+- [Tech Stack](#tech-stack)
+- [Prerequisites](#prerequisites)
+- [Getting Started](#getting-started)
+- [Repository Structure](#repository-structure)
+- [Running a Problem](#running-a-problem)
+- [Tooling and Checks](#tooling-and-checks)
+- [Topics Overview](#topics-overview)
+- [Topic Details](#topic-details)
+- [Conventions](#conventions)
+- [Author](#author)
+
+## About
+
+This repository is a complete, progressive Python course. It contains eleven
+topics and fifty-five assignments that model realistic scenarios such as billing,
+logistics, banking, payroll, retail and API services. The goal is to practice a
+single concept at a time while keeping the code readable and idiomatic.
+
+Key properties of the repository:
+
+- **Standard library only** — no third-party runtime dependencies.
+- **Typed and checked** — public code is fully type-hinted and passes Mypy strict.
+- **Consistent layout** — every problem uses the same folder and tooling setup.
+- **Runnable examples** — each problem prints a sample that matches its README.
+
+## Tech Stack
+
+| Area | Tool | Version |
+| --- | --- | --- |
+| Language | Python | >= 3.13 |
+| Linter | Ruff | 0.11.2 |
+| Formatter | Black | 25.1.0 |
+| Type checker | Mypy (strict) | 1.15.0 |
+| Environment | Shared `.venv` at repository root | — |
+
+## Prerequisites
+
+- Python 3.13 or newer installed and available on `PATH`.
+- Git installed.
+- A POSIX shell or Windows PowerShell (commands below use PowerShell).
+
+## Getting Started
+
+Clone the repository and create the shared virtual environment at the root:
+
+```powershell
+git clone https://github.com/Hemang71006/python-core-oo-hemang.git
+cd python-core-oo-hemang
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+```
+
+Install the pinned development tools (identical in every problem):
+
+```powershell
+pip install -r t11-exception-handling\t11-p01-atm-withdrawal-flow\requirements-dev.txt
+```
+
+The `.venv` directory is shared across all topics and is not committed.
+
+## Repository Structure
+
+```text
+python-core-oo-hemang/
+├── README.md
+├── .gitignore
+├── .venv/                                  # shared environment (not committed)
+├── t01-python-syntax-dynamic-typing-type-hints/
+├── t02-list-tuple-dict-set/
+├── t03-comprehensions/
+├── t04-functions/
+├── t05-modules/
+├── t06-virtual-environments-and-pip/
+├── t07-oo-python-class-and-object/
+├── t08-inheritance/
+├── t09-polymorphism/
+├── t10-dataclasses/
+└── t11-exception-handling/
+    ├── README.md                           # topic overview
+    ├── t11-p01-atm-withdrawal-flow/
+    │   ├── README.md
+    │   ├── pyproject.toml
+    │   ├── requirements-dev.txt
+    │   └── src/atm/
+    │       ├── __init__.py
+    │       └── withdrawal.py
+    └── ...                                 # one folder per problem
+```
+
+Every problem folder follows the same shape: a `README.md`, a `pyproject.toml`, a
+pinned `requirements-dev.txt`, and a `src/<package>/` with an empty `__init__.py`
+and a single implementation module.
+
+## Running a Problem
+
+Open a terminal in any problem folder and run its module:
+
+```powershell
+cd t11-exception-handling\t11-p01-atm-withdrawal-flow
+python src/atm/withdrawal.py
+```
+
+Each problem's README shows the exact sample input and expected output.
+
+## Tooling and Checks
+
+Run these from inside a problem folder:
+
+```powershell
+ruff check .
+black --check .
+mypy --strict src
+```
+
+- **Ruff** enforces lint rules (target `py313`, line length 88).
+- **Black** enforces formatting (line length 88).
+- **Mypy** runs in strict mode over the `src` package.
+
+## Topics Overview
+
+| # | Topic | Focus |
+| --- | --- | --- |
+| 1 | Python Syntax, Dynamic Typing and Type Hints | Syntax, validation, `Decimal`, `TypedDict` |
+| 2 | Lists, Tuples, Dictionaries and Sets | Choosing and combining collections |
+| 3 | Comprehensions | List/dict/set comprehensions and generators |
+| 4 | Functions | Arguments, closures, decorators, caching |
+| 5 | Python Modules | Packages, imports, `__main__`, circular imports |
+| 6 | Virtual Environments and pip | Isolation, pinning, hashing, conflicts |
+| 7 | Classes and Objects | Attributes, properties, special methods, value objects |
+| 8 | Inheritance | `super()`, mixins, MRO, composition, Template Method |
+| 9 | Polymorphism | Interfaces, duck typing, ABCs, Strategy, registries |
+| 10 | Dataclasses | `frozen`, defaults, `__post_init__`, `slots`, serialization |
+| 11 | Exception Handling | Specific errors, cleanup, chaining, `ExceptionGroup`, rollback |
+
+## Topic Details
 
 ## Topic 1: Python Syntax, Dynamic Typing and Type Hints
 
@@ -267,3 +415,48 @@ covers:
 
 Together, these exercises show how dataclasses keep small records concise,
 immutable when needed, validated on creation and easy to serialize.
+
+## Topic 11: Exception Handling
+
+Topic 11 shows how to handle errors deliberately, from catching specific
+exceptions to guaranteed clean-up, one error contract, grouped errors and
+compensating transactions. It covers:
+
+- `try`, `except`, `else` and `finally` for deliberate error handling.
+- Specific exception handling instead of a bare `except`.
+- Custom exception classes and exception hierarchies.
+- Exception chaining with `raise ... from` and safe logging of the cause.
+- `ExceptionGroup` and `except*` for aggregating batch failures.
+- Resource clean-up with `with` and `try/finally`.
+- Compensation and rollback with the Saga pattern.
+
+### Topic 11 Assignments
+
+1. **ATM Withdrawal Flow** — handle non-numeric input and insufficient funds
+   with `try`/`except`/`else` and friendly messages.
+2. **Safe CSV Upload Processing with Clean-up** — keep processing after a bad
+   row and always close the file and remove a lock with `try/finally`.
+3. **Consistent API Error Responses** — map known and unknown exceptions to one
+   error contract with `raise from` and safe logging.
+4. **Bulk Customer Import with ExceptionGroup** — collect every validation error
+   and raise one `ExceptionGroup` handled with `except*`.
+5. **Order Fulfillment with Rollback** — compensate completed steps in reverse
+   order when a later step fails.
+
+Together, these exercises show how deliberate error handling keeps programs
+predictable, leak-free and recoverable.
+
+## Conventions
+
+- **Branching** — each topic is developed on a `feature/tNN-<topic>` branch cut
+  from the latest `main`.
+- **Commits** — one problem per commit, using messages like
+  `feat: [Hemang] - <summary>` and `docs: [Hemang] - <summary>`.
+- **Code style** — type hints everywhere, PEP 8, short useful comments, and no
+  unnecessary abstractions or dependencies.
+- **No tests** — problems are verified by running the sample and the configured
+  linters, not by a test suite.
+
+## Author
+
+**Hemang**
